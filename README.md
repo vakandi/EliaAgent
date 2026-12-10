@@ -60,7 +60,6 @@ Your credentials never leave your machine in Local mode. Every action is on the 
 ## 🔒 Security you can check
 
 - 🔒 **Your account is a closed door** — agents, files and history are visible to you alone
-- ✅ **Nothing happens without your yes** — sending, posting, paying and deleting wait for approval
 - 📜 **Every action is on the record** — permanent, exportable history of what each agent did
 - 🛑 **You can end any session** — see every signed-in device, cut off one or all
 - 🏠 **Your data stays where you put it** — Local mode or EU cloud, your choice
